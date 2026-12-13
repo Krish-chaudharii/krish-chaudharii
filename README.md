@@ -10,7 +10,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/krish-chaudarii">
+  <a href="https://github.com/krish-chaudharii">
     <img src="https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white" />
   </a>
   <img src="https://img.shields.io/badge/Focus-Artificial%20Intelligence-blue?style=flat" />
